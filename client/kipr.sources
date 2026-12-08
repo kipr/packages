@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://kipr.github.io/packages
+Suites: trixie
+Components: main
+Architectures: arm64
+Signed-By: /usr/share/keyrings/kipr-archive-keyring.pgp

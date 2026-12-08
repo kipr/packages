@@ -1,0 +1,14 @@
+# KIPR APT repository manifest.
+#
+# One line per package: <download URL> <sha256>
+# The repository is rebuilt from scratch from this file on every push to main,
+# so the newest line for a package wins and removing a line removes the package.
+# To publish a new version, replace that package's line. To roll back, revert it.
+# Get the hash with: curl -sL <URL> | sha256sum
+
+https://github.com/kipr/libkar/releases/download/v1.0.1/libkar-1.0.1-Linux.deb 8a8cbffa139ffcc63e7bf2beee6958988893da421e48284fa5f7d132e18b33ba
+https://github.com/kipr/pcompiler/releases/download/v1.0.1/pcompiler-1.0.1-Linux.deb d2c9ffdee3e6c0aeffe644245602e607cbfd6bd022d1cb7a4cdf592f09c77197
+https://github.com/kipr/libwallaby/releases/download/v1.2.5/kipr-1.2.5-Linux.deb aec2a5381562fe97952dfe30e9ba633db4e0de400efa65426a8bbcc51432f483
+# BotUI 2.x (Qt 6 / Wayland) is only released from the fork so far. Move this to kipr/botui once it is released there.
+https://github.com/twells46/botui/releases/download/v2.0.1/botui-2.0.1-Linux.deb 9f05678bf06ecd7e4bf4f50388c99b4ee5aeeb0f7c0faff62da5a7d6abe21621
+# TODO: voldigate-slim-wombat has no release yet; it only exists in wombat-os (Git LFS).

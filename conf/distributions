@@ -1,0 +1,8 @@
+Origin: KIPR
+Label: KIPR
+Codename: trixie
+Suite: stable
+Architectures: arm64
+Components: main
+Description: KIPR packages for the Wombat (Raspberry Pi OS 13 / Debian trixie)
+SignWith: default
